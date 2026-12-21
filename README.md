@@ -48,7 +48,7 @@ AI-Study-Assistant/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/AI-Study-Assistant.git
+git clone https://github.com/feba-jose44/AI-Study-Assistant.git
 cd AI-Study-Assistant
 ```
 
